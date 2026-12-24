@@ -101,7 +101,13 @@ Sample requests:
 | 404 | Resource not found |
 | 409 | Duplicate (email, category name, budget) |
 
-```
+## API Documentation
+
+Swagger UI: http://localhost:8080/swagger-ui/index.html
+
+
+
+![Swagger UI](ExpenseTrackerAPI/screenshots/swagger.png)
 
 ## Run tests
 `mvn test`
